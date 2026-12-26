@@ -2231,6 +2231,14 @@
     "featured": false
   },
   {
+    "name": "Open Doc Tools",
+    "url": "https://opendoctools.com/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "80 free PDF, image and document tools: merge, split, compress, sign, OCR, PDF to Excel. Most run in the browser without uploading files.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
